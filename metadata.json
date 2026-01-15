@@ -1,0 +1,5 @@
+{
+  "name": "LoL Mindset Tracker",
+  "description": "A performance analysis tool for League of Legends players. It extracts strategic advice from educational videos using Gemini AI, tracks in-game adherence to these concepts, and correlates mindset discipline with win rates.",
+  "requestFramePermissions": []
+}
